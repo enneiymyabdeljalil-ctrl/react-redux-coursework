@@ -1,12 +1,40 @@
-# React + Vite
+# React + Vite Starter
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A lightweight React starter project using Vite for local development and production builds.
 
-Currently, two official plugins are available:
+This repository currently contains the starter setup. It is a foundation for frontend practice rather than a completed portfolio application.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Technologies
 
-## Expanding the ESLint configuration
+- React 19
+- Vite 6
+- JavaScript
+- ESLint
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Getting started
+
+```bash
+git clone https://github.com/enneiymyabdeljalil-ctrl/Project-1-.git
+cd Project-1-
+npm install
+npm run dev
+```
+
+Open the local URL printed by Vite in the terminal.
+
+## Available scripts
+
+| Command | Purpose |
+|---|---|
+| `npm run dev` | Start the development server |
+| `npm run build` | Build the app for production |
+| `npm run preview` | Preview the production build |
+| `npm run lint` | Run ESLint |
+
+## Next steps
+
+Use this starter to practise React components, props, state, and responsive styling.
+
+---
+
+*Learning project — React with Vite.*
