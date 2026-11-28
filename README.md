@@ -1,62 +1,58 @@
-# React & Redux Coursework
+# TP9 – FIFA (React 18 + Redux)
 
-A collection of practical React and Redux exercises completed during my Development Digital studies at OFPPT.
+Application de gestion des championnats, clubs, joueurs et matchs d’une fédération de football.
+Module M204 – Développer en FrontEnd (DEVOWFS, 2ème année).
 
-Each exercise is kept in a separate Git branch so that its code and progress remain independent.
-
-## Repository structure
-
-| Branch | Area | Description |
-|---|---|---|
-| [`react-counter`](https://github.com/enneiymyabdeljalil-ctrl/React_2/tree/react-counter) | React | Counter practice |
-| [`react-0`](https://github.com/enneiymyabdeljalil-ctrl/React_2/tree/react-0) | React | Introductory component-based page |
-| [`react-2`](https://github.com/enneiymyabdeljalil-ctrl/React_2/tree/react-2) | React | Counter exercise |
-| [`tp1-react`](https://github.com/enneiymyabdeljalil-ctrl/React_2/tree/tp1-react) | React | Practical work 1 |
-| [`tp2-react`](https://github.com/enneiymyabdeljalil-ctrl/React_2/tree/tp2-react) | React | Practical work 2 |
-| [`tp3-react`](https://github.com/enneiymyabdeljalil-ctrl/React_2/tree/tp3-react) | React | Practical work 3 |
-| [`tp4-react`](https://github.com/enneiymyabdeljalil-ctrl/React_2/tree/tp4-react) | React | Practical work 4 |
-| [`tp5-react`](https://github.com/enneiymyabdeljalil-ctrl/React_2/tree/tp5-react) | React | Practical work 5 |
-| [`formulaire`](https://github.com/enneiymyabdeljalil-ctrl/React_2/tree/formulaire) | React Forms | Form component exercise |
-| [`tp6-redux`](https://github.com/enneiymyabdeljalil-ctrl/React_2/tree/tp6-redux) | Redux | Practical work 6 |
-| [`tp7-redux`](https://github.com/enneiymyabdeljalil-ctrl/React_2/tree/tp7-redux) | Redux | Practical work 7 |
-| [`tp8-redux`](https://github.com/enneiymyabdeljalil-ctrl/React_2/tree/tp8-redux) | Redux | Practical work 8 |
-
-## Getting started
-
-Clone the repository:
+## Démarrage
 
 ```bash
-git clone https://github.com/enneiymyabdeljalil-ctrl/React_2.git
-cd React_2
-```
-
-Choose the branch you want to work on:
-
-```bash
-git switch tp6-redux
 npm install
-npm start
+npm start        # http://localhost:3000
 ```
 
-Replace `tp6-redux` with the branch you want to explore.
+1. Ouvrir `/register` et créer un compte (aucun utilisateur n’existe au départ).
+2. Se connecter → redirection vers l’accueil.
 
-## Technologies
+## Stack
+React 18 · Redux classique (`combineReducers`, `redux-thunk`, `loggerMiddleware` manuel) · React Router 6 · React Icons · CSS pur (design tokens, dark mode, responsive).
 
-- React
-- JavaScript and JSX
-- Redux
-- HTML5 and CSS3
-- npm
-- Git and GitHub
+## Structure
+```
+src/
+├─ components/   Navbar, ProtectedRoute, EntityForm, MatchCard, PlayerCard, Toolbar…
+├─ pages/        Home, About, Login, Register, Leagues*, Clubs*, Players*, Matchs*
+├─ redux/
+│  ├─ reducers/  auth, league, club, player, match + index (combineReducers)
+│  ├─ middleware/loggerMiddleware.js   (journalise + redirige vers /login si non connecté)
+│  ├─ actions.js, types.js, initialData.js, store.js
+├─ utils/helpers.js
+└─ styles/global.css
+```
 
-## Learning goals
+## Notes
+- Les championnats sont chargés depuis `https://worldcup26.ir/get/soccer/leagues` ; si l’API est injoignable ou renvoie un format inattendu, les 4 championnats de l’annexe sont utilisés (un bandeau l’indique).
+- Les statistiques (nombre de matchs, clubs, joueurs, buts, victoires) sont calculées depuis le store.
+- Seul le slice `auth` est conservé dans `localStorage` pour survivre à un rafraîchissement.
+- Filtres + tri présents sur chaque page de liste.
 
-- Build reusable React components.
-- Manage component state and user interactions.
-- Organize frontend projects.
-- Understand Redux fundamentals through practical exercises.
-- Use Git branches to keep coursework organized.
+## Captures d’écran
+_Ajouter ici les captures (login, accueil, listes, détails, formulaires)._
 
 ---
 
-*Educational coursework — maintained as a learning portfolio.*
+## Application Screenshots
+
+### Screenshot 1
+![Application Screenshot 1](assets/images/screenshot-1.png)
+
+### Screenshot 2
+![Application Screenshot 2](assets/images/screenshot-2.png)
+
+### Screenshot 3
+![Application Screenshot 3](assets/images/screenshot-3.png)
+
+### Screenshot 4
+![Application Screenshot 4](assets/images/screenshot-4.png)
+
+### Screenshot 5
+![Application Screenshot 5](assets/images/screenshot-5.png)
