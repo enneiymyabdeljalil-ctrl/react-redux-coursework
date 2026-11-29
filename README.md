@@ -1,34 +1,48 @@
-# react-redux-coursework
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/enneiymyabdeljalil-ctrl/react-redux-coursework/main/assets/banners/main-night.svg" />
+  <img src="https://raw.githubusercontent.com/enneiymyabdeljalil-ctrl/react-redux-coursework/main/assets/banners/main-day.svg" width="100%" alt="main banner" />
+</picture>
 
-My React / JSX / Redux coursework, organized **one project per branch**.
-Each branch keeps the original project structure and full commit history.
+Practical works of my **Développement Digital** training at OFPPT (React and Redux), organized **one project per branch**. Every branch keeps its original structure and commit history.
 
 ```bash
-git clone https://github.com/enneiymyabdeljalil-ctrl/react-redux-coursework
-cd react-redux-coursework
-git checkout tp8-redux-budget   # switch to any project below
+git clone --branch tp9-redux --single-branch https://github.com/enneiymyabdeljalil-ctrl/react-redux-coursework.git
 ```
 
-## React (JSX, components, state)
+## React
 
-| Branch | What it contains |
-|---|---|
-| [`react-0-jsx-tp1`](../../tree/react-0-jsx-tp1) | React basics and JSX (TP1): Header, Navigation, Content, Footer components |
-| [`react-0-from-react2`](../../tree/react-0-from-react2) | Variant of the React 0 / JSX project |
-| [`react-2-counter`](../../tree/react-2-counter) | Counter app: components, state and props |
-| [`react-2-counter-docs`](../../tree/react-2-counter-docs) | Counter app with a documented README |
-| [`formulaire-form`](../../tree/formulaire-form) | React form (`formul` component) |
-| [`formulaire-from-react2`](../../tree/formulaire-from-react2) | Variant of the React form project |
-| [`project-1-vite`](../../tree/project-1-vite) | React project built with Vite |
+| Branch | Project | Topics |
+|---|---|---|
+| [`react-0-jsx-tp1`](https://github.com/enneiymyabdeljalil-ctrl/react-redux-coursework/tree/react-0-jsx-tp1) | Student Profile Page | JSX, components |
+| [`react-2-counter`](https://github.com/enneiymyabdeljalil-ctrl/react-redux-coursework/tree/react-2-counter) | Counter App | `useState`, props |
+| [`formulaire-form`](https://github.com/enneiymyabdeljalil-ctrl/react-redux-coursework/tree/formulaire-form) | Registration Form | controlled inputs, forms |
+| [`project-1-vite`](https://github.com/enneiymyabdeljalil-ctrl/react-redux-coursework/tree/project-1-vite) | React + Vite Starter | Vite tooling |
 
 ## Redux
 
-| Branch | What it contains |
-|---|---|
-| [`tp7-redux`](../../tree/tp7-redux) | TP7: first Redux project (store, reducers) |
-| [`tp8-redux-budget`](../../tree/tp8-redux-budget) | TP8: budget and expenses tracker with react-redux |
-| [`tp9-redux`](../../tree/tp9-redux) | TP9: larger Redux app (pages, components, middleware, reducers) |
+| Branch | Project | Topics |
+|---|---|---|
+| [`tp7-redux`](https://github.com/enneiymyabdeljalil-ctrl/react-redux-coursework/tree/tp7-redux) | Potion Workshop | actions, reducer, store |
+| [`tp8-redux-budget`](https://github.com/enneiymyabdeljalil-ctrl/react-redux-coursework/tree/tp8-redux-budget) | Budget & Expense Tracker | combined reducers, hooks |
+| [`tp9-redux`](https://github.com/enneiymyabdeljalil-ctrl/react-redux-coursework/tree/tp9-redux) | Football Manager | Redux Thunk, React Router, protected routes |
 
-## Notes
-- `main` only holds this index; the projects themselves are in the branches above.
-- Install and run any branch with `npm install` then `npm start` (or `npm run dev` for the Vite project).
+## Variant branches
+
+These branches contain the same source code as another branch and only differ by their README. They come from an earlier course repository:
+
+- [`react-0-from-react2`](https://github.com/enneiymyabdeljalil-ctrl/react-redux-coursework/tree/react-0-from-react2) → same code as [`react-0-jsx-tp1`](https://github.com/enneiymyabdeljalil-ctrl/react-redux-coursework/tree/react-0-jsx-tp1)
+- [`formulaire-from-react2`](https://github.com/enneiymyabdeljalil-ctrl/react-redux-coursework/tree/formulaire-from-react2) → same code as [`formulaire-form`](https://github.com/enneiymyabdeljalil-ctrl/react-redux-coursework/tree/formulaire-form)
+- [`react-2-counter-docs`](https://github.com/enneiymyabdeljalil-ctrl/react-redux-coursework/tree/react-2-counter-docs) → same code as [`react-2-counter`](https://github.com/enneiymyabdeljalil-ctrl/react-redux-coursework/tree/react-2-counter)
+
+## How to use
+
+```bash
+git clone https://github.com/enneiymyabdeljalil-ctrl/react-redux-coursework.git
+cd react-redux-coursework
+git switch tp8-redux-budget   # any branch above
+npm install && npm start
+```
+
+---
+
+<sub>Student projects built for learning and practice.</sub>
