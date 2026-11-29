@@ -1,23 +1,60 @@
-# React 0 — Introductory Components
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/enneiymyabdeljalil-ctrl/react-redux-coursework/main/assets/banners/react-0-jsx-tp1-night.svg" />
+  <img src="https://raw.githubusercontent.com/enneiymyabdeljalil-ctrl/react-redux-coursework/main/assets/banners/react-0-jsx-tp1-day.svg" width="100%" alt="react-0-jsx-tp1 banner" />
+</picture>
 
-> **Project location updated:** the maintained copy of this exercise is now part of the React coursework repository.
+<p align="center">
+  <img src="https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=111827" alt="React 19" />
+  <img src="https://img.shields.io/badge/Create_React_App-5-09D3AC?style=for-the-badge&logo=createreactapp&logoColor=white" alt="Create React App" />
+</p>
 
-Use the [React 0 branch in React & Redux Coursework](https://github.com/enneiymyabdeljalil-ctrl/React_2/tree/react-0) for the current version.
+# Student Profile Page
 
-This standalone repository is kept as a historical copy. New changes should be made in the branch linked above to avoid maintaining two copies of the same exercise.
+A student profile page built from reusable React function components. It is the first exercise of the course: JSX syntax, component composition and layout with inline styles.
 
-## Topics
+## Features
 
-- React components
-- Page composition
-- Reusable interface sections
+- Page composed from `Header`, `Navigation`, `ProfilPage` and `Footer`
+- `ProfilPage` assembles three panels: `Detail`, `Generale` (a table of general information) and `Other`
+- Flexbox layout with a responsive wrap, styled with JSX style objects
+- Exercise statement included as `TP1 - JSX.pdf`
 
-## Run the maintained project
+## Getting started
 
 ```bash
-git clone https://github.com/enneiymyabdeljalil-ctrl/React_2.git
-cd React_2
-git switch react-0
+git clone --branch react-0-jsx-tp1 --single-branch https://github.com/enneiymyabdeljalil-ctrl/react-redux-coursework.git react-0-jsx-tp1
+cd react-0-jsx-tp1
 npm install
 npm start
 ```
+
+Then open <http://localhost:3000>.
+
+To create a production build: `npm run build`.
+
+## Project structure
+
+```text
+src/
+├── Components/
+│   ├── header/Header.jsx
+│   ├── navigation/Navigation.jsx
+│   ├── Content/
+│   │   ├── profil.jsx      # page layout
+│   │   ├── detail.jsx
+│   │   ├── generale.jsx
+│   │   └── other.jsx
+│   └── Footer/Footer.jsx
+├── App.js
+└── index.js
+```
+
+## What I practiced
+
+- JSX syntax and function components
+- Splitting a page into small reusable components
+- Inline styles and flexbox layout
+
+---
+
+Part of [**react-redux-coursework**](https://github.com/enneiymyabdeljalil-ctrl/react-redux-coursework): all my React and Redux practical works, one project per branch. Course: OFPPT · Développement Digital · M204.
