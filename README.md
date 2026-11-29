@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/enneiymyabdeljalil-ctrl/React_2/tree/tp9-redux"><img src="https://img.shields.io/badge/Branch-tp9--redux-15803D?style=for-the-badge&logo=git&logoColor=white" alt="Branch tp9-redux" /></a>
+  <a href="https://github.com/enneiymyabdeljalil-ctrl/react-redux-coursework/tree/tp9-redux"><img src="https://img.shields.io/badge/Branch-tp9--redux-15803D?style=for-the-badge&logo=git&logoColor=white" alt="Branch tp9-redux" /></a>
   <img src="https://img.shields.io/badge/React-18.2-61DAFB?style=for-the-badge&logo=react&logoColor=111827" alt="React 18.2" />
   <img src="https://img.shields.io/badge/Redux-4.2-764ABC?style=for-the-badge&logo=redux&logoColor=white" alt="Redux 4.2" />
   <img src="https://img.shields.io/badge/React_Router-6-CA4245?style=for-the-badge&logo=reactrouter&logoColor=white" alt="React Router 6" />
@@ -75,8 +75,8 @@ The screenshots below show the application interface.
 **Requirements:** Node.js and npm.
 
 ```bash
-git clone --branch tp9-redux --single-branch https://github.com/enneiymyabdeljalil-ctrl/React_2.git
-cd React_2
+git clone --branch tp9-redux --single-branch https://github.com/enneiymyabdeljalil-ctrl/react-redux-coursework.git
+cd react-redux-coursework
 npm install
 npm start
 ```
@@ -164,5 +164,5 @@ TP9/
 
 <p align="center">
   <sub>Built for learning and practice · React components · Classic Redux · Front-end development</sub><br />
-  <a href="https://github.com/enneiymyabdeljalil-ctrl/React_2/tree/tp9-redux">View TP9 source code</a>
+  <a href="https://github.com/enneiymyabdeljalil-ctrl/react-redux-coursework/tree/tp9-redux">View TP9 source code</a>
 </p>
