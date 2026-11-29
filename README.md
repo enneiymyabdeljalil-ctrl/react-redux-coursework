@@ -1,39 +1,37 @@
-# Personal Budget & Expense Tracker
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/enneiymyabdeljalil-ctrl/react-redux-coursework/main/assets/banners/tp8-redux-budget-night.svg" />
+  <img src="https://raw.githubusercontent.com/enneiymyabdeljalil-ctrl/react-redux-coursework/main/assets/banners/tp8-redux-budget-day.svg" width="100%" alt="tp8-redux-budget banner" />
+</picture>
 
-A React practice project for recording a budget and tracking expenses.
+<p align="center">
+  <img src="https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=111827" alt="React 19" />
+  <img src="https://img.shields.io/badge/Redux-5-764ABC?style=for-the-badge&logo=redux&logoColor=white" alt="Redux 5" />
+  <img src="https://img.shields.io/badge/Create_React_App-5-09D3AC?style=for-the-badge&logo=createreactapp&logoColor=white" alt="Create React App" />
+</p>
+
+# Budget & Expense Tracker
+
+A personal budget and expense tracker. The budget and the expenses are handled by two reducers combined into one Redux store.
 
 ## Features
 
-- Enter a budget.
-- Add expense information.
-- Display expenses in a table.
-- View summary cards.
+- Set or modify the budget
+- Add an expense (title and amount in DH) and delete it
+- Expenses displayed in a table
+- Summary cards showing each expense
 
-## Built with
-
-- React
-- JavaScript (JSX)
-- CSS
-- Create React App
-
-## Run locally
-
-Make sure Node.js and npm are installed.
+## Getting started
 
 ```bash
-git clone https://github.com/enneiymyabdeljalil-ctrl/Tp8.git
-cd Tp8
+git clone --branch tp8-redux-budget --single-branch https://github.com/enneiymyabdeljalil-ctrl/react-redux-coursework.git tp8-redux-budget
+cd tp8-redux-budget
 npm install
 npm start
 ```
 
-The development server opens the application at [http://localhost:3000](http://localhost:3000).
+Then open <http://localhost:3000>.
 
-To create a production build:
-
-```bash
-npm run build
-```
+To create a production build: `npm run build`.
 
 ## Project structure
 
@@ -43,16 +41,24 @@ src/
 │   ├── BudgetForm.jsx
 │   ├── ExpenseForm.jsx
 │   ├── ExpenseTable.jsx
-│   ├── Header.jsx
-│   └── SummaryCards.jsx
-├── App.js
-└── App.css
+│   ├── SummaryCards.jsx
+│   └── Header.jsx
+├── Redux/
+│   ├── ActionsTypes.jsx
+│   ├── ActionsCreators.jsx
+│   ├── BudgetReducer.jsx
+│   ├── ExpenseReducer.jsx
+│   ├── rootReducer.jsx
+│   └── Store.jsx
+└── App.js
 ```
 
-## Purpose
+## What I practiced
 
-This project is part of my React learning practice. It helps me work with components, forms, displayed data, and basic budget calculations.
+- Action types and action creators
+- Several reducers combined with a root reducer
+- Reading state with `useSelector`, writing with `useDispatch`
 
 ---
 
-*Student project — built for learning and practice.*
+Part of [**react-redux-coursework**](https://github.com/enneiymyabdeljalil-ctrl/react-redux-coursework): all my React and Redux practical works, one project per branch. Course: OFPPT · Développement Digital · M204.
